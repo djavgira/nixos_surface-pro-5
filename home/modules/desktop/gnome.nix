@@ -12,7 +12,6 @@
 
   # 删除不需要的 GNOME 应用
   environment.gnome.excludePackages = with pkgs; [
-    gnome-photos
     gnome-tour
     yelp
     gnome-maps

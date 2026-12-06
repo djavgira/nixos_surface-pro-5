@@ -12,6 +12,8 @@
 
   # 允许非自由软件
   nixpkgs.config.allowUnfree = true;
+  # minio-client 上游已弃用并被标为 insecure（26.11 起需要显式允许）
+  nixpkgs.config.permittedInsecurePackages = [ "minio-client-2025-08-13T08-35-41Z" ];
 
   # 系统基础设置
   time.timeZone = "Asia/Shanghai";

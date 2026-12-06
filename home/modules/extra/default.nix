@@ -4,5 +4,6 @@
   imports = [
     ./ssh.nix
     ./gc.nix
+    ./remote-build.nix
   ];
 }
